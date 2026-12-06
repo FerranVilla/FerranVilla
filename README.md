@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hola! Sóc el Ferran 👋
 
-<!--
-**FerranVilla/FerranVilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiant de 4t de **Multimèdia, Aplicacions i Videojocs** a la UVic. M'agrada fer videojocs i experiències interactives, des de la idea fins que algú hi pot jugar.
 
-Here are some ideas to get you started:
+🌲 Portfoli: [ferranvilla.com](https://ferranvilla.com)  
+🎮 Jocs: [ferranvilla.itch.io](https://ferranvilla.itch.io)  
+💼 [LinkedIn](https://www.linkedin.com/in/ferran-vill%C3%A0-alsina-076120269)  
+📫 ferranvilla04@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projectes destacats
+
+| Projecte | Què és | Eines |
+|---|---|---|
+| [Waterpulse](https://github.com/FerranVilla/waterpulse) | Waterpolo arcade per a navegador amb habilitats especials. Premis Lúdic de Catalunya 2026 | Unity · C# |
+| [Takes Two to Tango](https://github.com/FerranVilla/takes-two-to-tango) | Joc de ritme cooperatiu per a dos jugadors | Godot · GDScript |
+| [Portfoli 3D](https://github.com/FerranVilla/portfoli-3d) | El meu portfoli web en 3D ([ferranvilla.com](https://ferranvilla.com)) | JavaScript · Three.js · Vite |
+| [ConeRace](https://ferranvilla.itch.io/conerace) | Curses per a dos jugadors, el meu primer joc en 3D | Multijugador local |
+| [Rapinyaires de Catalunya](https://github.com/FerranVilla/rapinyaires-catalunya-web) | Web divulgativa sobre les aus rapinyaires | HTML · CSS · JavaScript |
+
+## Eines
+
+Unity (C#) · Godot (GDScript) · Unreal Engine · JavaScript · Three.js · HTML/CSS · Git
+
+---
+
+🔎 Busco **pràctiques curriculars a partir de febrer de 2027** (Barcelona o Osona). Si creus que puc encaixar al teu equip, escriu-me!
