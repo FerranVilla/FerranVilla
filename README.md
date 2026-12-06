@@ -16,11 +16,12 @@ Estudiant de 4t de **Multimèdia, Aplicacions i Videojocs** a la UVic. M'agrada 
 | [Last Memory](https://github.com/FerranVilla/last-memory) | Terror psicològic en realitat virtual ambientat en un poble durant la Guerra Civil | Unity · C# · VR |
 | [Portfoli 3D](https://github.com/FerranVilla/portfoli-3d) | El meu portfoli web en 3D ([ferranvilla.com](https://ferranvilla.com)) | JavaScript · Three.js · Vite |
 | [ConeRace](https://ferranvilla.itch.io/conerace) | Curses per a dos jugadors, el meu primer joc en 3D | Multijugador local |
+| [Escacs en Qt](https://github.com/FerranVilla/escacs-qt) | Taulell d'escacs per a dos jugadors amb mode edició, moviments legals, rellotge i coronació | C++ · Qt Widgets |
 | [Rapinyaires de Catalunya](https://github.com/FerranVilla/rapinyaires-catalunya-web) | Web divulgativa sobre les aus rapinyaires | HTML · CSS · JavaScript |
 
 ## Eines
 
-Unity (C#) · Godot (GDScript) · Unreal Engine · JavaScript · Three.js · HTML/CSS · Git
+Unity (C#) · Godot (GDScript) · Unreal Engine · C++ · Qt · JavaScript · Three.js · HTML/CSS · Git
 
 ---
 
