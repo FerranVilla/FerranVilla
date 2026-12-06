@@ -14,7 +14,7 @@ Estudiant de 4t de **Multimèdia, Aplicacions i Videojocs** a la UVic. M'agrada 
 | [Waterpulse](https://github.com/FerranVilla/waterpulse) | Waterpolo arcade per a navegador amb habilitats especials. Premis Lúdic de Catalunya 2026 | Unity · C# |
 | [Takes Two to Tango](https://github.com/FerranVilla/takes-two-to-tango) | Joc de ritme cooperatiu per a dos jugadors | Godot · GDScript |
 | [Portfoli 3D](https://github.com/FerranVilla/portfoli-3d) | El meu portfoli web en 3D ([ferranvilla.com](https://ferranvilla.com)) | JavaScript · Three.js · Vite |
-| [ConeRace](https://ferranvilla.itch.io/conerace) | Curses per a dos jugadors, el meu primer joc en 3D | Multijugador local |
+| [ConeRace](https://github.com/FerranVilla/conerace) | Curses per a dos jugadors, el meu primer joc en 3D ([juga-hi a itch.io](https://ferranvilla.itch.io/conerace)) | Unity · C# |
 | [Rapinyaires de Catalunya](https://github.com/FerranVilla/rapinyaires-catalunya-web) | Web divulgativa sobre les aus rapinyaires | HTML · CSS · JavaScript |
 
 ## Eines
